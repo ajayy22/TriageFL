@@ -4,6 +4,16 @@ A three-layer statistical filter that defends federated learning against poisone
 
 This is an M.Tech dissertation project (Ajay Y, CSE AI&ML, VIT Chennai — guide: Dr. Ilavendhan A).
 
+## Contents
+
+- [The Problem](#the-problem)
+- [The Idea](#the-idea)
+- [Results](#results)
+- [Project Layout](#project-layout)
+- [Setup](#setup)
+- [Running It](#running-it)
+- [Troubleshooting](#troubleshooting)
+
 ## The problem
 
 In federated learning, nobody shares raw data — each client trains locally and only sends back its model weight update. The server averages everyone's update together (this is called FedAvg). The problem: a malicious client can send a deliberately corrupted update, and a plain average has no way to tell honest and malicious updates apart — a single bad update is enough to drag the whole average off course. In robust-statistics terms, the mean's **breakdown point is 0%**.
