@@ -1,0 +1,16 @@
+attack_type,method,n_seeds,final_acc_mean,final_acc_std,detection_recall_mean,detection_recall_std,fpr_mean,fpr_std
+label_flip,fedavg,3,97.04,0.09,0.0,0.0,0.0,0.0
+label_flip,krum,3,82.94,0.67,1.0,0.0,0.875,0.0
+label_flip,multi_krum,3,97.76,0.02,1.0,0.0,0.625,0.0
+label_flip,triage,3,98.3,0.38,0.9,0.0,0.246,0.021
+label_flip,trimmed_mean,3,97.75,0.04,0.0,0.0,0.0,0.0
+noise,fedavg,3,89.53,4.87,0.0,0.0,0.0,0.0
+noise,krum,3,86.32,1.85,1.0,0.0,0.875,0.0
+noise,multi_krum,3,96.75,1.4,1.0,0.0,0.625,0.0
+noise,triage,3,98.44,0.15,1.0,0.0,0.208,0.012
+noise,trimmed_mean,3,98.62,0.05,0.0,0.0,0.0,0.0
+scaling,fedavg,3,98.7,0.06,0.0,0.0,0.0,0.0
+scaling,krum,3,82.94,0.67,1.0,0.0,0.875,0.0
+scaling,multi_krum,3,97.76,0.02,1.0,0.0,0.625,0.0
+scaling,triage,3,98.54,0.09,1.0,0.0,0.237,0.02
+scaling,trimmed_mean,3,98.84,0.02,0.0,0.0,0.0,0.0

@@ -1,0 +1,4 @@
+attack_type,baseline_final_acc_%,triage_final_acc_%,detection_recall,false_positive_rate,detection_accuracy,avg_round_time_baseline_s,avg_round_time_triage_s
+label_flip,97.04,98.59,0.9,0.275,0.76,47.596,30.463
+scaling,98.76,98.66,1.0,0.212,0.83,30.873,30.547
+noise,95.71,98.44,1.0,0.2,0.84,30.263,30.402

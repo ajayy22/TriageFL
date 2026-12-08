@@ -1,0 +1,15 @@
+# TriageFL — dependencies
+# Tested against: Python 3.13.5, PyTorch 2.10.0 (per project spec).
+# Left unpinned so `pip install -r requirements.txt` picks up whatever is
+# already compatible with your installed PyTorch/CUDA setup; if you're
+# installing PyTorch fresh on a machine with no NVIDIA GPU, install the
+# CPU build first from https://pytorch.org/get-started/locally/ before
+# running this file, then re-run it to pick up the rest.
+torch
+torchvision
+numpy
+matplotlib
+scikit-learn
+gradio
+plotly
+pandas

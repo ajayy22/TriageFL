@@ -1,0 +1,10 @@
+# Dataset (re-downloaded automatically by torchvision on first run)
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS cruft
+.DS_Store
+Thumbs.db
