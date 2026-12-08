@@ -101,6 +101,3 @@ pip install --upgrade --force-reinstall --only-binary=:all: numpy
 
 **A run seems to hang with no output for a while.** Normal on the first run per attack type — the model is training, and printing only happens once a round finishes. If it's stuck for several minutes with zero output, that's not normal; stop it and check the error.
 
-## License
-
-MIT
